@@ -1,0 +1,10 @@
+{
+  "plugin.name": "收藏夹",
+  "plugin.description": "收藏常用的文件和文件夹，在任意工作区快速打开。",
+  "menu.toggle": "收藏 / 取消收藏",
+  "page.list": "收藏",
+  "setting.openFolderIn.title": "收藏文件夹的打开方式",
+  "setting.openFolderIn.description": "从收藏列表中选择文件夹时在哪个窗口打开。",
+  "setting.openFolderIn.newWindow": "新窗口",
+  "setting.openFolderIn.currentWindow": "当前窗口"
+}

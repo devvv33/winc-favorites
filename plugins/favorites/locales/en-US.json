@@ -1,0 +1,10 @@
+{
+  "plugin.name": "Favorites",
+  "plugin.description": "Keep files and folders you use often, and open them from any workspace.",
+  "menu.toggle": "Add / Remove Favorite",
+  "page.list": "Favorites",
+  "setting.openFolderIn.title": "Open favorite folders in",
+  "setting.openFolderIn.description": "Where a folder opens when chosen from the favorites list.",
+  "setting.openFolderIn.newWindow": "New window",
+  "setting.openFolderIn.currentWindow": "Current window"
+}

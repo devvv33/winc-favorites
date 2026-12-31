@@ -1,0 +1,48 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "manifestVersion": 1,
+  "type": "code",
+  "license": "MIT",
+  "id": "devvv33.favorites",
+  "name": "%plugin.name%",
+  "description": "%plugin.description%",
+  "version": "0.1.0",
+  "winc": ">=0.4.0",
+  "categories": ["tools"],
+  "permissions": [
+    { "kind": "process", "command": "${plugin:dir}/.winc-bin/winc-favorites" },
+    { "kind": "process", "command": "${plugin:dir}/.winc-bin/winc-favorites.exe" },
+    { "kind": "file", "scope": "all" }
+  ],
+  "main": {
+    "command": {
+      "macos": "${plugin:dir}/.winc-bin/winc-favorites",
+      "linux": "${plugin:dir}/.winc-bin/winc-favorites",
+      "windows": "${plugin:dir}/.winc-bin/winc-favorites.exe"
+    },
+    "platforms": ["macos", "linux", "windows"]
+  },
+  "contributes": {
+    "settings": [
+      {
+        "key": "openFolderIn",
+        "title": "%setting.openFolderIn.title%",
+        "description": "%setting.openFolderIn.description%",
+        "type": "choice",
+        "options": ["newWindow", "currentWindow"],
+        "optionLabels": ["%setting.openFolderIn.newWindow%", "%setting.openFolderIn.currentWindow%"],
+        "default": "newWindow"
+      }
+    ],
+    "menus": [
+      { "command": "main:devvv33.favorites.toggle", "where": ["file", "folder", "tab", "project"], "title": "%menu.toggle%" }
+    ],
+    "pages": [
+      { "id": "list", "title": "%page.list%", "icon": "icons/star.svg", "where": "sidebar" }
+    ],
+    "keybindings": [
+      { "key": "ctrl+alt+o", "command": "main:devvv33.favorites.open" },
+      { "key": "ctrl+alt+shift+o", "command": "main:devvv33.favorites.toggle" }
+    ]
+  }
+}
