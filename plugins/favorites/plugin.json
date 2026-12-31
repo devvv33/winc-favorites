@@ -20,7 +20,39 @@
       "linux": "${plugin:dir}/.winc-bin/winc-favorites",
       "windows": "${plugin:dir}/.winc-bin/winc-favorites.exe"
     },
-    "platforms": ["macos", "linux", "windows"]
+    "platforms": ["macos", "linux", "windows"],
+    "binaries": {
+      "linux-arm64": {
+        "url": "https://github.com/devvv33/winc-favorites/releases/download/v0.1.0/favorites-linux-arm64.zip",
+        "sha256": "bed5089b4144ddc1334ac390f861c1929110f71eae9177aee52bd39160be3ba9",
+        "size": 298913
+      },
+      "linux-x64": {
+        "url": "https://github.com/devvv33/winc-favorites/releases/download/v0.1.0/favorites-linux-x64.zip",
+        "sha256": "271ba64d6e23766079eed789f9173e2a55f314342c82d637e533de03ad6c11f0",
+        "size": 320614
+      },
+      "macos-arm64": {
+        "url": "https://github.com/devvv33/winc-favorites/releases/download/v0.1.0/favorites-macos-arm64.zip",
+        "sha256": "1d3d9d4bb0fa24e878653402d7ea6ef950a8f8a074868c600e8f93a21db43cb1",
+        "size": 240730
+      },
+      "macos-x64": {
+        "url": "https://github.com/devvv33/winc-favorites/releases/download/v0.1.0/favorites-macos-x64.zip",
+        "sha256": "477c1125898be9feb9e65b5902597199970a47dd94aa06944a07cc082b86fd6e",
+        "size": 261340
+      },
+      "windows-arm64": {
+        "url": "https://github.com/devvv33/winc-favorites/releases/download/v0.1.0/favorites-windows-arm64.zip",
+        "sha256": "faa707826d09448188375f28451bfe1303ec9a4ff5a34f968ed6f0bfa40363e8",
+        "size": 182207
+      },
+      "windows-x64": {
+        "url": "https://github.com/devvv33/winc-favorites/releases/download/v0.1.0/favorites-windows-x64.zip",
+        "sha256": "64c9f2a84d74f242af53b4ae12ed25b37ba2c956e1085248249f04005d9832d5",
+        "size": 196030
+      }
+    }
   },
   "contributes": {
     "settings": [

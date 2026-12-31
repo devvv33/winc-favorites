@@ -12,11 +12,15 @@
 
 收藏和备注保存在 Winc 配置目录的 `plugin-data/favorites/favorites.json`，不写入项目目录。暂不支持 SSH 和 WSL 远程路径。
 
-## 从源码安装
+## 安装
+
+[v0.1.0 发布包](https://github.com/devvv33/winc-favorites/releases/tag/v0.1.0) 由 Winc 按系统和架构选择。每个 ZIP 仅包含可执行程序，插件清单、图标和翻译随源码提供。
+
+### 从源码安装
 
 需要 Winc 0.4.0 或更高版本，以及 Rust 稳定版工具链。在仓库根目录运行以下命令。
 
-### Windows（PowerShell）
+#### Windows（PowerShell）
 
 ```powershell
 cargo build --release --locked
@@ -24,7 +28,7 @@ New-Item -ItemType Directory -Force plugins/favorites/.winc-bin
 Copy-Item target/release/winc-favorites.exe plugins/favorites/.winc-bin/
 ```
 
-### macOS 和 Linux
+#### macOS 和 Linux
 
 ```bash
 cargo build --release --locked
@@ -35,8 +39,6 @@ cp target/release/winc-favorites plugins/favorites/.winc-bin/
 在 Winc 的「设置 → 插件 → 添加插件」中选择 `plugins/favorites`，安装并启用「收藏夹」。插件需要运行本地程序并访问全部文件，以便打开当前工作区之外的收藏。
 
 ## 开发
-
-首次发布前，插件与 Rust 包的版本统一保持 `0.1.0`。
 
 ```bash
 cargo fmt --check
